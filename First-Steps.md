@@ -47,7 +47,7 @@ If you have both Litematica and BuildPrint installed, Litescape lists placements
 The viewer window has three main parts:
 
 - Left sidebar (`⌘B` or `Ctrl+B`): connection indicator (`Live` or `Offline`), the server switcher, the search button (`⌘K` or `Ctrl+K`), Share requests, Selection, Your placements, Shared on this server, your player name and dimension, and the Settings button.
-- Top bar: breadcrumbs showing the current view, status chips (dimensions, chunk load coverage, live progress, active shader pack), and buttons for Reload (`R`), Fit to view (`F`), Shaders (`V`), Screenshot (`S`), and toggling the Details panel (`I`).
+- Top bar: breadcrumbs showing the current view, status chips (dimensions, chunk load coverage, live progress, active shader pack), and buttons for Reload (`R`), Fit to view (`F`), Shaders (`V`), Screenshot (`S`), Record video, and toggling the Details panel (`I`).
 - Right details panel (`I`): two tabs, **Details** (build progress, overview, sharing, notes, connected parts, portals, surroundings, mob spawning, access, contributors, materials) and **Shaders**.
 
 At the bottom of the 3D stage, the layer bar lets you slice vertically or step through the survival build order. The compass badge in the corner rotates to point North as you orbit.

@@ -102,7 +102,7 @@ Type to filter and jump to:
 
 - Your area selection, local placements, and shared schematics
 - Remembered servers (to switch servers without opening the dropdown)
-- Viewer commands (layer modes, block filters, ghost toggle, fit to view, reload, screenshot, copy material list)
+- Viewer commands (layer modes, block filters, ghost toggle, fit to view, reload, screenshot, record a video, copy material list)
 - Shader controls (toggle shaders, pick an installed pack, switch profiles, jump to Sunrise, Noon, Sunset, or Midnight)
 - Sharing actions for the open placement
 - Themes and languages
@@ -112,6 +112,19 @@ Use `↑` and `↓` to highlight an entry, `Enter` to run it, and `Esc` to close
 ## Screenshots
 
 Press `S` or click the camera button in the top bar to download a PNG screenshot named after the view. The saved image is centered on the whole 3D view, even when the details panel is open, and works with shader packs on or off.
+
+## Videos
+
+Click the video button next to the screenshot button, or search the command palette for "Record video", and pick one:
+
+- **Turntable**: the camera makes one full turn around the build, keeping your current zoom and tilt. 12 seconds.
+- **Build timelapse**: Order mode from the first stage to the finished build, then a 2-second hold on it. A big build shows every few stages, so the video stays under 19 seconds.
+
+The video records the 3D view only, never the sidebar or panels, so player names and coordinates stay out of it. It's 1280×720 at 30 frames a second and works with shader packs on or off. While it records, a bar at the top of the view shows the progress, and **Cancel** or `Esc` stops it. The rest of the viewer is held until the take ends, and then the camera, layer mode and stage go back to where they were.
+
+The file downloads named after the view, such as `Cottage-turntable.webm`. It is WebM where the browser can write it (Chrome, Edge, Firefox and the desktop app) and MP4 where it can only write that. Either stays under 10 MB, so you can post it to Discord as it is.
+
+A slow computer takes longer to record, but the video plays at the same speed. Browsers that can't record a canvas don't show the video commands.
 
 ## Themes, languages, and settings
 
