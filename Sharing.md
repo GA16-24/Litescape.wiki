@@ -2,6 +2,8 @@
 
 When both your client and the server run Litescape, you can share your schematic placements so other players can view them in 3D, check live build progress, read your notes, and load them into Litematica. You choose which placements to share.
 
+To show a build to someone who doesn't have the mod, use [Export as Web Page](Export-as-Web-Page) instead: it saves one file that opens in any browser.
+
 ## Sharing a placement
 
 1. Load and place a schematic in Litematica or BuildPrint.

@@ -14,6 +14,7 @@
 **Multiplayer and sharing**
 
 - [Sharing](Sharing)
+- [Export as Web Page](Export-as-Web-Page)
 - [Surroundings](Surroundings)
 - [Multiple Servers](Multiple-Servers)
 
