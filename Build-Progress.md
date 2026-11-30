@@ -59,3 +59,13 @@ Switching to **Remaining** or **Problems** automatically re-frames the camera ar
 You can also click any row in the status legend to jump to a filter: clicking **Placed correctly** switches to **All**, clicking **Still missing** switches to **Remaining**, and clicking any problem or unloaded row switches to **Problems**.
 
 To hide missing blocks completely (for example, to inspect only what has already been built), switch off **Show missing blocks as ghosts** or press `G`.
+
+## Stepping through problems
+
+Below the filter buttons, the **Build progress** panel counts the problems: wrong blocks, wrong orientation or state, and wrong redstone settings. Press **Next** (`N`) or **Previous** (`Shift+N`) to go through them one at a time. The camera turns to each one and a box marks it, drawn through any blocks in front. The panel shows which one you're on (for example, `Problem 3 of 41`), what's wrong, the block the schematic wants with its properties, and its coordinates. Screen readers announce the same. Both commands are also in the command palette.
+
+The walk goes from the bottom layer up, row by row within each layer, so Next doesn't jump around the build. It follows the live status. When you fix the block you're on, the panel says **Fixed**, and Next carries on from there instead of starting over. Once every problem is fixed it shows **All problems fixed**.
+
+Missing blocks aren't part of the walk. Early in a build almost everything is missing, so they'd bury the mistakes. Use the **Remaining** filter or the Order layer mode for those.
+
+If a problem is hidden, the walk shows it: in **Up to** or **Layer** mode the slider moves to its layer, in **Order** mode the stage moves forward to it, and an isolated material is cleared.

@@ -153,6 +153,7 @@ Changing the language reloads the page. If you use a shader pack that includes m
 | `1`                    | Filter: show all blocks (with build progress)                      |
 | `2`                    | Filter: show remaining blocks (with build progress)                |
 | `3`                    | Filter: show problems only (with build progress)                   |
+| `N` / `Shift+N`        | Go to the next or previous problem block (with build progress)     |
 | `⌘K` / `Ctrl+K` or `?` | Open command palette                                               |
 | `⌘B` / `Ctrl+B`        | Toggle sidebar                                                     |
 | `I`                    | Toggle details panel                                               |
