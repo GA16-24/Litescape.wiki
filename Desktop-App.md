@@ -10,6 +10,25 @@ As soon as you start Minecraft in an instance with Litescape installed, the app 
 
 Once the app has connected to Minecraft on your computer, running `/litweb` or clicking the chat link in game brings the desktop app to the front. If the app does not respond within 10 seconds, the game opens a browser tab.
 
+## More than one viewer window
+
+With two monitors you can keep the 3D view on one and the materials list, or another build, on the other. **File > New Window** (`⌘N` on macOS, `Ctrl+N` on Windows and Linux) opens another viewer window on the view in front. To open a different view in its own window, `⌘`-click it in the sidebar (`Ctrl`-click on Windows and Linux), or highlight it in the command palette and press `⌘Enter` / `Ctrl+Enter`. The palette also has **Open in new window** for the view you're on. A browser tab works the same way already, so the viewer offers this only in the app.
+
+Every viewer window works like the first one. It switches to the waiting screen when Minecraft closes and back to its own view when Minecraft starts again on the same port, reloads by itself if its page crashes, and is listed in the **Window** menu. The second and later windows carry a number in their title, such as "Litescape (2)", so you can tell them apart there.
+
+What each window keeps for itself, and what they share:
+
+| Per window                                | Shared by all windows                   |
+| ----------------------------------------- | --------------------------------------- |
+| The open view                             | Theme                                   |
+| The server it shows (the server switcher) | Language                                |
+| Sidebar and details panel open or closed  | Hidden shares                           |
+| Details or Shaders tab                    | Zoom (Chromium zooms a whole address)   |
+
+Picking another server in one window leaves the others where they are. A new window starts with the layout you changed last. The window you open from passes its view and server to the new one.
+
+You can have up to four viewer windows open, since each draws its build on the graphics card. At four, **New Window** is greyed out and the viewer says to close one first. Closing a window closes only that one; quitting the app still saves and stops the Test Server first. The app remembers the size and place of the main window (the first one, or the oldest still open after it closes) and reopens with that one window. Farm Test, Test Server and Settings stay single windows.
+
 ## Managing instances and updates
 
 Every time you open or focus the waiting screen, the app scans your launchers and custom folders:
@@ -56,10 +75,11 @@ The Test Server needs Java 25 for Minecraft 26.3. The app searches `JAVA_HOME`, 
 
 ## Desktop app menu shortcuts
 
-On macOS these items are in the **Litescape** menu. On Windows and Linux they are in the **File** menu.
+On macOS these items are in the **Litescape** menu, apart from New Window, which is in **File**. On Windows and Linux they are all in the **File** menu.
 
 | Shortcut               | Action                           |
 | ---------------------- | -------------------------------- |
+| `⌘N` / `Ctrl+N`        | Open another viewer window       |
 | `⌘,` / `Ctrl+,`        | Open Settings (instance folders) |
 | `⌘⇧F` / `Ctrl+Shift+F` | Open Farm Test window            |
 | `⌘⇧S` / `Ctrl+Shift+S` | Open Test Server window          |
