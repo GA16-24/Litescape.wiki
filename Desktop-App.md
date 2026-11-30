@@ -29,6 +29,18 @@ Picking another server in one window leaves the others where they are. A new win
 
 You can have up to four viewer windows open, since each draws its build on the graphics card. At four, **New Window** is greyed out and the viewer says to close one first. Closing a window closes only that one; quitting the app still saves and stops the Test Server first. The app remembers the size and place of the main window (the first one, or the oldest still open after it closes) and reopens with that one window. Farm Test, Test Server and Settings stay single windows.
 
+## Opening schematic files
+
+The app is registered as a viewer for `.litematic` files on macOS, Windows (the installer) and Linux (the AppImage, `.deb` and `.rpm`). Any of these opens the file in the [Farm Test](Farm-Test) window, which is the app's schematic viewer:
+
+- Double-click the file, or right-click it and pick Litescape under **Open With**.
+- Drop one or more files on any Litescape window, including the waiting screen, or on the app's Dock icon (macOS) or program file.
+- If the app is already running, opening another file hands it to the running app instead of starting a second copy.
+
+The app only reads the file. It adds it to the list in the Farm Test sidebar and never moves, renames or writes to it. A file it can't read gets a dialog that says why.
+
+On Linux the AppImage only shows up under **Open With** if an AppImage integration tool such as AppImageLauncher has installed it; the `.deb` and `.rpm` register the file type when they install.
+
 ## Managing instances and updates
 
 Every time you open or focus the waiting screen, the app scans your launchers and custom folders:

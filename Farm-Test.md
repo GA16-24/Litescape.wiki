@@ -13,7 +13,9 @@ The test server runs Minecraft 26.3 and needs Java 25. The app looks for Java 25
 1. Open the Litescape desktop app.
 2. Click **Test a farm** on the waiting screen, or choose **Farm Test…** from the app menu (`⌘⇧F` on macOS, `Ctrl+Shift+F` on Windows and Linux).
 3. Pick any `.litematic` file from the left sidebar. The list scans the `schematics/` folder inside every detected Minecraft instance (up to 4 folders deep, showing up to 500 files newest first).
-4. To test a file stored elsewhere, click **Open file…** in the sidebar. The app remembers up to 50 manually opened files.
+4. To test a file stored elsewhere, click **Open file…** in the sidebar, double-click the file, or drop it on any Litescape window or the app's Dock icon. The app remembers up to 50 files opened this way and only reads them: it never moves, renames or changes them.
+
+A file the app can't read, such as a broken download or a file that isn't a schematic, gets a message saying why instead of opening. Files larger than 256 MB, or with more than 2 million NBT tags inside, are too large to open.
 
 Schematics up to 16,777,216 blocks and 32,768 unique block states are supported. The farm is pasted at X 0, Z 0 with its bottom at Y 64 (or lower if needed to stay under the Y 320 build limit).
 
