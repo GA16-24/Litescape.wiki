@@ -104,7 +104,7 @@ Mob spawning marks do not draw while a shader pack is active. Press `V` to turn 
 
 ### Does Litescape send my world or schematics anywhere?
 
-No. Your schematics only travel between your Minecraft client and the Minecraft server you choose to share them on, and the viewer web server only listens on `127.0.0.1`. External requests only occur when fetching shader pack metadata or downloads from Modrinth, fetching player skins from `textures.minecraft.net`, or downloading mod dependencies and server files in the desktop app.
+No. Your schematics only travel between your Minecraft client and the Minecraft server you choose to share them on, and the viewer web server only listens on `127.0.0.1`, unless you turn on [phone or tablet access](Phone-or-Tablet), which lets paired devices on your local network look at the viewer. External requests only occur when fetching shader pack metadata or downloads from Modrinth, fetching player skins from `textures.minecraft.net`, or downloading mod dependencies and server files in the desktop app.
 
 ### Can I use Litescape with BuildPrint instead of Litematica?
 

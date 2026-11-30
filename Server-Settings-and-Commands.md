@@ -48,6 +48,7 @@ These commands only exist on the desktop app's own Test Server, which runs them 
 ## Privacy and security
 
 - The client's local web server only listens on this computer (`127.0.0.1`), on the first free port from `8723` to `8732`, and refuses requests made by other websites.
+- The one exception is [phone or tablet access](Phone-or-Tablet), which is off until you turn it on in Settings. While it's on, a second, read-only listener on your local network address answers paired devices only. It uses plain HTTP, so it isn't encrypted.
 - Saved server lists and cached schematic copies live in `~/.litescape/<player UUID>/`, separated per Minecraft account.
 - Client shader settings are stored in `config/litweb-shaders.json`.
 - Network requests outside your Minecraft server only happen when you open the Shaders tab (fetching icons and download counts from Modrinth, or downloading a featured pack you click **Get** on), when loading contributor faces from Mojang (`textures.minecraft.net`), or when the desktop app installs dependencies or server jars from Modrinth and Fabric Meta.
