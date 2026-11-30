@@ -131,6 +131,7 @@ A slow computer takes longer to record, but the video plays at the same speed. B
 Click **Settings** at the bottom of the sidebar to open viewer preferences:
 
 - General: toggle the sidebar and details panel, pick your display language, open the Shaders tab, or click **Show all** to bring back views you hid from the sidebar.
+- Notifications: one switch each for share requests, updated schematics and finished builds. See [Notifications](#notifications).
 - Appearance: choose **System** (follows your computer's light or dark mode), **Light**, or **Dark**. Saved per browser.
 - Keyboard shortcuts: a quick reference of viewer shortcuts.
 
@@ -150,6 +151,24 @@ Litescape supports 10 languages and starts in your browser's language by default
 | 繁體中文           | `zh-TW` |
 
 Changing the language reloads the page. If you use a shader pack that includes matching Minecraft `.lang` files, pack option labels use the same language.
+
+## Notifications
+
+Litescape can tell you about three things while you're playing Minecraft and the viewer is in the background:
+
+| Switch              | You get a notification when                                         |
+| ------------------- | ------------------------------------------------------------------- |
+| Share requests      | Someone wants to share a schematic with you.                         |
+| Updated schematics  | The owner of a schematic you accepted updates its copy.              |
+| Finished builds     | The build you have open reaches 100%.                                |
+
+Turn them on in **Settings → Notifications**. In the desktop app they start on. In a browser they start off, and the first switch you turn on asks for the browser's permission. If you refuse, or the browser blocks notifications for the page, the switches stay off and the page says so. Allow notifications in the browser's site settings, then turn a switch on again.
+
+A notification names the player and the schematic. Click it to bring Litescape forward on that view. Nothing shows while you're looking at the viewer, since the page shows the request itself. You get each event once: not for what was already there when the page opened, not again after a reload or when the game reconnects, and not again when a finished build drops below 100% and comes back. Ten requests at once make one notification that lists them. With several viewer windows or tabs open, only one of them tells you.
+
+Keep the viewer open in its window or tab. While it's in the background with **Finished builds** on, it asks for the open build's progress about every 30 seconds (block counts only), instead of every 2 seconds. Share requests and updates come with the share list the viewer already reads.
+
+The notification text is made on your computer from what the viewer already has, and your browser or operating system shows it. Nothing extra leaves your computer.
 
 ## Keyboard shortcuts
 

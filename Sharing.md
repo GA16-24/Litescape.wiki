@@ -55,6 +55,7 @@ When another player shares a schematic you have access to, it waits for your ans
 - A notification toast appears with a **Review** button.
 - A dot appears on the sidebar toggle if your sidebar is closed.
 - The schematic shows up under **Share requests** at the top of the sidebar.
+- If you're in another window, such as Minecraft, you get a system notification. See [Notifications](Viewer#notifications).
 
 Click it to inspect the build, then click **Accept** to add it to **Shared on this server** or **Deny** to hide it. The server saves your choice per player and does not tell anyone else who denied a share.
 
