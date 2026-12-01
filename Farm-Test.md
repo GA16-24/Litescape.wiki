@@ -1,6 +1,6 @@
 # Farm Test
 
-The Litescape desktop app can test `.litematic` and WorldEdit `.schem` farm schematics in the background without opening Minecraft. It pastes your schematic into an empty void world on a local Fabric test server, stands a fake player at your chosen AFK spot, pulls your levers and buttons, tops up any containers you pick, fast-forwards the game the way `/tick sprint` does, and reports items per hour, smelting efficiency, and tick cost.
+The Litescape desktop app can test `.litematic`, WorldEdit `.schem` and structure `.nbt` farm schematics in the background without opening Minecraft. It pastes your schematic into an empty void world on a local Fabric test server, stands a fake player at your chosen AFK spot, pulls your levers and buttons, tops up any containers you pick, fast-forwards the game the way `/tick sprint` does, and reports items per hour, smelting efficiency, and tick cost.
 
 ## Before your first farm test
 
@@ -12,12 +12,12 @@ The test server runs Minecraft 26.3 and needs Java 25. The app looks for Java 25
 
 1. Open the Litescape desktop app.
 2. Click **Test a farm** on the waiting screen, or choose **Farm Test…** from the app menu (`⌘⇧F` on macOS, `Ctrl+Shift+F` on Windows and Linux).
-3. Pick any `.litematic` or `.schem` file from the left sidebar. The list scans the `schematics/` folder and WorldEdit's `config/worldedit/schematics/` folder inside every detected Minecraft instance (up to 4 folders deep, showing up to 500 files newest first).
+3. Pick any `.litematic`, `.schem` or `.nbt` file from the left sidebar. The list scans the `schematics/` folder and WorldEdit's `config/worldedit/schematics/` folder inside every detected Minecraft instance (up to 4 folders deep, showing up to 500 files newest first).
 4. To test a file stored elsewhere, click **Open file…** in the sidebar, double-click the file, or drop it on any Litescape window or the app's Dock icon. The app remembers up to 50 files opened this way and only reads them: it never moves, renames or changes them.
 
 A file the app can't read, such as a broken download or a file that isn't a schematic, gets a message saying why instead of opening. Files larger than 256 MB, or with more than 2 million NBT tags inside, are too large to open.
 
-Schematics up to 16,777,216 blocks and 32,768 unique block states are supported. A `.schem` from an older Minecraft version draws each block in its closest current state, and lists blocks the app can't draw (from mods, for example) under **Unknown blocks**. The farm is pasted at X 0, Z 0 with its bottom at Y 64 (or lower if needed to stay under the Y 320 build limit).
+Schematics up to 16,777,216 blocks and 32,768 unique block states are supported. A `.schem` or `.nbt` from an older Minecraft version draws each block in its closest current state, and lists blocks the app can't draw (from mods, for example) under **Unknown blocks**. The farm is pasted at X 0, Z 0 with its bottom at Y 64 (or lower if needed to stay under the Y 320 build limit).
 
 ## Setting up a test
 

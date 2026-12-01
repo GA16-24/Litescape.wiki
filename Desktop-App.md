@@ -31,7 +31,7 @@ You can have up to four viewer windows open, since each draws its build on the g
 
 ## Opening schematic files
 
-The app is registered as a viewer for Litematica `.litematic` files and WorldEdit/Sponge `.schem` files (Sponge versions 2 and 3) on macOS, Windows (the installer) and Linux (the AppImage, `.deb` and `.rpm`). Any of these opens the file in the [Farm Test](Farm-Test) window, which is the app's schematic viewer:
+The app is registered as a viewer for Litematica `.litematic` files, WorldEdit/Sponge `.schem` files (Sponge versions 2 and 3) and structure `.nbt` files (from structure blocks, datapacks and Create) on macOS, Windows (the installer) and Linux (the AppImage, `.deb` and `.rpm`). Any of these opens the file in the [Farm Test](Farm-Test) window, which is the app's schematic viewer:
 
 - Double-click the file, or right-click it and pick Litescape under **Open With**.
 - Drop one or more files on any Litescape window, including the waiting screen, or on the app's Dock icon (macOS) or program file.
@@ -39,7 +39,7 @@ The app is registered as a viewer for Litematica `.litematic` files and WorldEdi
 
 The app only reads the file. It adds it to the list in the Farm Test sidebar and never moves, renames or writes to it. A file it can't read gets a dialog that says why. Old MCEdit `.schematic` files with numeric block ids aren't supported.
 
-On macOS Litescape registers as an alternate viewer for `.schem`, so if another app already opens them, pick Litescape under **Open With** or drop the file on the window.
+On macOS Litescape registers as an alternate viewer for `.schem` and `.nbt`, so if another app already opens them, pick Litescape under **Open With** or drop the file on the window. A structure file with several palettes (one per variant, like a shipwreck's) shows the first, and the Details panel says how many there are. Structures you save with a structure block live inside your world folder (`saves/<world>/generated/<namespace>/structures`), which the app doesn't scan; open them from there.
 
 On Linux the AppImage only shows up under **Open With** if an AppImage integration tool such as AppImageLauncher has installed it; the `.deb` and `.rpm` register the file type when they install.
 
