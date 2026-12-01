@@ -12,7 +12,7 @@ The test server runs Minecraft 26.3 and needs Java 25. The app looks for Java 25
 
 1. Open the Litescape desktop app.
 2. Click **Test a farm** on the waiting screen, or choose **Farm Test…** from the app menu (`⌘⇧F` on macOS, `Ctrl+Shift+F` on Windows and Linux).
-3. Pick any `.litematic`, `.schem` or `.nbt` file from the left sidebar. The list scans the `schematics/` folder and WorldEdit's `config/worldedit/schematics/` folder inside every detected Minecraft instance (up to 4 folders deep, showing up to 500 files newest first).
+3. Pick any `.litematic`, `.schem` or `.nbt` file from the left sidebar. Once the list has more than 10 files, a filter box above it finds one by name. The list scans the `schematics/` folder and WorldEdit's `config/worldedit/schematics/` folder inside every detected Minecraft instance (up to 4 folders deep, showing up to 500 files newest first).
 4. To test a file stored elsewhere, click **Open file…** in the sidebar, double-click the file, or drop it on any Litescape window or the app's Dock icon. The app remembers up to 50 files opened this way and only reads them: it never moves, renames or changes them.
 
 A file the app can't read, such as a broken download or a file that isn't a schematic, gets a message saying why instead of opening. Files larger than 256 MB, or with more than 2 million NBT tags inside, are too large to open.
