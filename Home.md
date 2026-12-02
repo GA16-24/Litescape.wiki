@@ -4,7 +4,7 @@ Litescape is a Fabric mod for Minecraft 1.21.1 to 26.3 that shows your Litematic
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GA16-24/Litescape/main/docs/images/viewer-dark.png">
-  <img alt="A cottage placement about 80% built in the Litescape viewer. Placed blocks render normally, missing roof blocks appear as ghost blocks, and the details panel shows build progress and sharing controls." src="https://raw.githubusercontent.com/GA16-24/Litescape/main/docs/images/viewer-light.png">
+  <img alt="A cottage placement about 80% built in the Litescape viewer. Placed blocks render normally, missing roof blocks appear as ghost blocks, and the details panel shows build progress and the problems left." src="https://raw.githubusercontent.com/GA16-24/Litescape/main/docs/images/viewer-light.png">
 </picture>
 
 You can try a live demo of the viewer at [litescapemc.pages.dev](https://litescapemc.pages.dev).
